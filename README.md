@@ -41,6 +41,7 @@ Errors are returned as RFC 7807 problem details (400 validation, 401/403 auth, 4
 |---|---|
 | `DB_URL`, `DB_USER`, `DB_PASSWORD` | MySQL (default URL `jdbc:mysql://localhost:3306/ecomm_products`) |
 | `REDIS_HOST`, `REDIS_PORT` | Redis (default `localhost:6379`) |
+| `REDIS_TIMEOUT`, `REDIS_CONNECT_TIMEOUT` | Redis command / connect timeouts (default `500ms` / `1s`); keep them short so an outage falls back to the source quickly |
 | `PRODUCT_SOURCE` | `db` (default) or `fakestore` |
 | `AUTH_JWK_SET_URI` | AuthService key endpoint (default `http://localhost:5555/oauth2/jwks`) |
 | `EUREKA_ENABLED`, `EUREKA_URL` | Service registry |
